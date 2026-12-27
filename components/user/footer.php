@@ -20,29 +20,29 @@
                 <h6 class="fw-bold">Menu</h6>
                 <ul class="list-unstyled mb-0">
                     <li class="mb-2"><a href="<?= base_url ?>" class="fg-warning text-decoration-none">Beranda</a></li>
-                    <li class="mb-2"><a href="<?= base_url . "user/produk.php" ?>" class="fg-warning text-decoration-none">Produk</a></li>
-                    <li><a href="<?= base_url . "user/dealer.php" ?>" class="fg-warning text-decoration-none">Dealer</a></li>
+                    <li class="mb-2"><a href="<?= base_url . "pages/produks/produk.php" ?>" class="fg-warning text-decoration-none">Produk</a></li>
+                    <li><a href="<?= base_url . "pages/dealer.php" ?>" class="fg-warning text-decoration-none">Dealer</a></li>
                 </ul>
             </div>
 
             <div class="col-6 lg:col-2">
                 <h6 class="fw-bold">Bantuan</h6>
                 <ul class="list-unstyled mb-0">
-                    <li class="mb-2"><a href="<?= base_url . "user/errorpage.php"; ?>" class="fg-warning text-decoration-none">FAQ</a></li>
-                    <li class="mb-2"><a href="<?= base_url . "user/errorpage.php"; ?>" class="fg-warning text-decoration-none">Kontak</a></li>
-                    <li><a href="<?= base_url . "user/errorpage.php"; ?>" class="fg-warning text-decoration-none">Kebijakan Privasi</a></li>
+                    <li class="mb-2"><a href="<?= base_url . "pages/errorpage.php"; ?>" class="fg-warning text-decoration-none">FAQ</a></li>
+                    <li class="mb-2"><a href="<?= base_url . "pages/errorpage.php"; ?>" class="fg-warning text-decoration-none">Kontak</a></li>
+                    <li><a href="<?= base_url . "pages/errorpage.php"; ?>" class="fg-warning text-decoration-none">Kebijakan Privasi</a></li>
                 </ul>
             </div>
 
             <div class="col-6 lg:col-2">
                 <h6 class="fw-bold">Tentang Kami</h6>
                 <ul class="list-unstyled mb-0">
-                    <li class="mb-2"><a href="<?= base_url . "user/errorpage.php"; ?>" class="fg-warning text-decoration-none">Blog</a></li>
-                    <li class="mb-2"><a href="<?= base_url . "user/errorpage.php"; ?>" class="fg-warning text-decoration-none">Sejarah</a></li>
-                    <li class="mb-2"><a href="<?= base_url . "user/errorpage.php"; ?>" class="fg-warning text-decoration-none">Dealer</a></li>
-                    <li class="mb-2"><a href="<?= base_url . "user/errorpage.php"; ?>" class="fg-warning text-decoration-none">Acara</a></li>
-                    <li class="mb-2"><a href="<?= base_url . "user/errorpage.php"; ?>" class="fg-warning text-decoration-none">Karir</a></li>
-                    <li><a href="<?= base_url . "user/errorpage.php"; ?>" class="fg-warning text-decoration-none">Arsip Produk</a></li>
+                    <li class="mb-2"><a href="<?= base_url . "pages/errorpage.php"; ?>" class="fg-warning text-decoration-none">Blog</a></li>
+                    <li class="mb-2"><a href="<?= base_url . "pages/errorpage.php"; ?>" class="fg-warning text-decoration-none">Sejarah</a></li>
+                    <li class="mb-2"><a href="<?= base_url . "pages/errorpage.php"; ?>" class="fg-warning text-decoration-none">Dealer</a></li>
+                    <li class="mb-2"><a href="<?= base_url . "pages/errorpage.php"; ?>" class="fg-warning text-decoration-none">Acara</a></li>
+                    <li class="mb-2"><a href="<?= base_url . "pages/errorpage.php"; ?>" class="fg-warning text-decoration-none">Karir</a></li>
+                    <li><a href="<?= base_url . "pages/errorpage.php"; ?>" class="fg-warning text-decoration-none">Arsip Produk</a></li>
                 </ul>
             </div>
         </div>
@@ -52,12 +52,12 @@
         <div class="d-flex flex-column md:flex-row justify-content-between gap-2">
             <small>&copy; <?= date('Y') ?> Wimcycle. Semua hak dilindungi.</small>
             <ul class="list-unstyled mb-0 d-flex gap-4">
-                <li class="mb-2"><a href="<?= base_url . "user/errorpage.php"; ?>" class="fg-warning text-decoration-none">Blog</a></li>
-                <li class="mb-2"><a href="<?= base_url . "user/errorpage.php"; ?>" class="fg-warning text-decoration-none">Sejarah</a></li>
-                <li class="mb-2"><a href="<?= base_url . "user/errorpage.php"; ?>" class="fg-warning text-decoration-none">Dealer</a></li>
-                <li class="mb-2"><a href="<?= base_url . "user/errorpage.php"; ?>" class="fg-warning text-decoration-none">Acara</a></li>
-                <li class="mb-2"><a href="<?= base_url . "user/errorpage.php"; ?>" class="fg-warning text-decoration-none">Karir</a></li>
-                <li><a href="<?= base_url . "user/errorpage.php"; ?>" class="fg-warning text-decoration-none">Arsip Produk</a></li>
+                <li class="mb-2"><a href="<?= base_url . "pages/errorpage.php"; ?>" class="fg-warning text-decoration-none">Blog</a></li>
+                <li class="mb-2"><a href="<?= base_url . "pages/errorpage.php"; ?>" class="fg-warning text-decoration-none">Sejarah</a></li>
+                <li class="mb-2"><a href="<?= base_url . "pages/errorpage.php"; ?>" class="fg-warning text-decoration-none">Dealer</a></li>
+                <li class="mb-2"><a href="<?= base_url . "pages/errorpage.php"; ?>" class="fg-warning text-decoration-none">Acara</a></li>
+                <li class="mb-2"><a href="<?= base_url . "pages/errorpage.php"; ?>" class="fg-warning text-decoration-none">Karir</a></li>
+                <li><a href="<?= base_url . "pages/errorpage.php"; ?>" class="fg-warning text-decoration-none">Arsip Produk</a></li>
             </ul>
         </div>
     </footer>

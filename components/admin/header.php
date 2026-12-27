@@ -40,9 +40,9 @@
             <ul class="navbar-nav me-auto mb-2 lg:mb-0 gap-5">
                 <li class="nav-item">
                     <?php if (($_SESSION['is_logged'] ?? null) == 1) : ?>
-                        <a href="<?= base_url . "user/auth/logout.php"; ?>" class="btn btn-solid theme-danger">Logout</a>
+                        <a href="<?= base_url . "logic/logout_handler.php"; ?>" class="btn btn-solid theme-danger">Logout</a>
                     <?php else : ?>
-                        <a href="<?= base_url . "user/auth/login.php"; ?>" class="btn btn-solid theme-danger">Login</a>
+                        <a href="<?= base_url . "pages/auth/login.php"; ?>" class="btn btn-solid theme-danger">Login</a>
                     <?php endif; ?>
                 </li>
             </ul>

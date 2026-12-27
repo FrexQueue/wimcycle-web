@@ -75,7 +75,7 @@ $sql_eksekusi_kategori = mysqli_query($koneksi, $sql_kategori);
                             if ($data['gambar'] !== 'comingsoon.png') :
                         ?>
                                 <li>
-                                    <a class="menu-item" href="<?= base_url . "user/produks/produk.php?id_kategori=" . $data['id_kategori']; ?>">
+                                    <a class="menu-item" href="<?= base_url . "pages/produks/produk.php?id_kategori=" . $data['id_kategori']; ?>">
                                         <?= $data['nama_kategori']; ?>
                                     </a>
                                 </li>
@@ -86,7 +86,7 @@ $sql_eksekusi_kategori = mysqli_query($koneksi, $sql_kategori);
 
                         <li class="menu-divider" role="separator"></li>
 
-                        <li><a href="<?= base_url . "user/produks/produk.php"; ?>" class="menu-item">Lihat Semua</a></li>
+                        <li><a href="<?= base_url . "pages/produks/produk.php"; ?>" class="menu-item">Lihat Semua</a></li>
 
                     </ul>
                 </li>
@@ -95,23 +95,23 @@ $sql_eksekusi_kategori = mysqli_query($koneksi, $sql_kategori);
                         Dukungan <i class="bi bi-chevron-down ms-2" aria-hidden="true"></i>
                     </button>
                     <ul class="menu" id="supportMenu">
-                        <li><a class="menu-item" href="<?= base_url . "user/errorpage.php"; ?>">Kontak Kami</a></li>
-                        <li><a class="menu-item" href="<?= base_url . "user/errorpage.php"; ?>">Garansi</a></li>
-                        <li><a class="menu-item" href="<?= base_url . "user/errorpage.php"; ?>">Registrasi Sepeda</a></li>
-                        <li><a class="menu-item" href="<?= base_url . "user/errorpage.php"; ?>">Panduan Ukuran Sepeda</a></li>
+                        <li><a class="menu-item" href="<?= base_url . "pages/errorpage.php"; ?>">Kontak Kami</a></li>
+                        <li><a class="menu-item" href="<?= base_url . "pages/errorpage.php"; ?>">Garansi</a></li>
+                        <li><a class="menu-item" href="<?= base_url . "pages/errorpage.php"; ?>">Registrasi Sepeda</a></li>
+                        <li><a class="menu-item" href="<?= base_url . "pages/errorpage.php"; ?>">Panduan Ukuran Sepeda</a></li>
                     </ul>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link active" href="<?= base_url . "user/dealer.php"; ?>">Dealer</a>
+                    <a class="nav-link active" href="<?= base_url . "pages/dealer.php"; ?>">Dealer</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link active" href="<?= base_url . "user/blog.php"; ?>">Blog</a>
+                    <a class="nav-link active" href="<?= base_url . "pages/blog.php"; ?>">Blog</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link active" href="<?= base_url . "user/events.php"; ?>">Wimmers Fun Day</a>
+                    <a class="nav-link active" href="<?= base_url . "pages/events.php"; ?>">Wimmers Fun Day</a>
                 </li>
                 <li class="nav-item">
-                    <a class="btn btn-solid theme-primary" href="<?= base_url . "user/auth/login.php"; ?>">Masuk</a>
+                    <a class="btn btn-solid theme-primary" href="<?= base_url . "pages/auth/login.php"; ?>">Masuk</a>
                 </li>
             </ul>
         </div>

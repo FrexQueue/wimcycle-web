@@ -35,8 +35,8 @@ Kemudian kunjungi `http://localhost:8000/`. Hentikan server dengan `Ctrl+C`.
 ## Halaman utama
 
 - `index.php` — beranda dan kategori produk
-- `user/produks/produk.php` — katalog dengan filter harga dan pengurutan
-- `user/produks/detail_produk.php` — detail sepeda
-- `user/dealer.php` — daftar dealer
-- `user/auth/login.php` — halaman masuk
-- `user/dashboards/` — dashboard berdasarkan peran pengguna
+- `pages/produks/produk.php` — katalog dengan filter harga dan pengurutan
+- `pages/produks/detail_produk.php` — detail sepeda
+- `pages/dealer.php` — daftar dealer
+- `pages/auth/login.php` — halaman masuk
+- `pages/dashboards/` — dashboard berdasarkan peran pengguna

@@ -2,7 +2,7 @@
 session_start();
 $title = $_SESSION['title'] = "Daftar Produk Sepeda Wimcycle";
 
-include "../../base/baseurl.php";
+include "../../baseurl.php";
 include "../../koneksi.php";
 
 if (isset($_GET['id_kategori'])) {
@@ -44,8 +44,8 @@ if ($harga_min) {
 if ($harga_max) {
 	$parameter_filter['harga_max'] = $harga_max;
 }
-$url_terbaru = base_url . "user/produks/produk.php?" . http_build_query(array_merge($parameter_filter, ['created_at' => 'terbaru']));
-$url_terlama = base_url . "user/produks/produk.php?" . http_build_query(array_merge($parameter_filter, ['created_at' => 'terlama']));
+$url_terbaru = base_url . "pages/produks/produk.php?" . http_build_query(array_merge($parameter_filter, ['created_at' => 'terbaru']));
+$url_terlama = base_url . "pages/produks/produk.php?" . http_build_query(array_merge($parameter_filter, ['created_at' => 'terlama']));
 
 global $koneksi;
 $sql_eksekusi = mysqli_query($koneksi, $sql);
@@ -73,7 +73,7 @@ $sql_eksekusi = mysqli_query($koneksi, $sql);
 	<?php include "../../components/user/header.php"; ?>
 
 	<!-- Background Section -->
-	<div class="row g-0" style="padding: 140px 0 60px 120px; background-image: url(<?= base_url . "assets/banner/bannerproduk.png"; ?>);">
+	<div class="row g-0" style="padding: 140px 0 60px 120px; background-image: url(<?= base_url . "assets/bannerproduk.png"; ?>);">
 		<div class="lg:col-4">
 			<h1 class="fw-bold">Produk</h1>
 			<p>Wimcycle menawarkan sepeda berkualitas dengan desain yang stylish</p>
@@ -92,11 +92,11 @@ $sql_eksekusi = mysqli_query($koneksi, $sql);
 					$data = mysqli_fetch_array($sql_eksekusi_search_kategori);
 				?>
 					<a href="<?= base_url; ?>" class="fg-black text-decoration-none fg-warning fs-lg">Beranda</a><span class="fs-lg">></span>
-					<a href="<?= base_url . "user/produks/produk.php"; ?>" class="fg-black text-decoration-none fg-warning fs-lg">Kategori</a><span class="fs-lg">></span>
-					<a href="<?= base_url . "user/produks/produk.php?id_kategori=" . $data['id_kategori']; ?>" class="fg-black text-decoration-none fg-warning fs-lg"><?= $data['nama_kategori']; ?></a>
+					<a href="<?= base_url . "pages/produks/produk.php"; ?>" class="fg-black text-decoration-none fg-warning fs-lg">Kategori</a><span class="fs-lg">></span>
+					<a href="<?= base_url . "pages/produks/produk.php?id_kategori=" . $data['id_kategori']; ?>" class="fg-black text-decoration-none fg-warning fs-lg"><?= $data['nama_kategori']; ?></a>
 				<?php else : ?>
 					<a href="<?= base_url; ?>" class="fg-black text-decoration-none fg-warning fs-lg">Beranda</a><span class="fs-lg">></span>
-					<a href="<?= base_url . "user/produks/produk.php"; ?>" class="fg-black text-decoration-none fg-warning fs-lg">Kategori</a>
+					<a href="<?= base_url . "pages/produks/produk.php"; ?>" class="fg-black text-decoration-none fg-warning fs-lg">Kategori</a>
 				<?php endif; ?>
 			</div>
 		</div>
@@ -155,8 +155,8 @@ $sql_eksekusi = mysqli_query($koneksi, $sql);
 									<li class="list-group-item px-0 py-1"><strong>FD / RD:</strong> <?= "Rp" . number_format($data['harga'], 0, ',', '.') ?></li>
 								</ul>
 								<div class="d-flex gap-2 justify-content-between mt-auto">
-									<a href="<?= base_url . "user/produks/detail_produk.php?id_sepeda=" . $data['id_sepeda']; ?>" class="btn btn-solid theme-primary rounded-pill w-100">Lihat Detail</a>
-									<a href="<?= base_url . "user/errorpage.php"; ?>" class="btn btn-solid theme-primary rounded-pill">
+									<a href="<?= base_url . "pages/produks/detail_produk.php?id_sepeda=" . $data['id_sepeda']; ?>" class="btn btn-solid theme-primary rounded-pill w-100">Lihat Detail</a>
+									<a href="<?= base_url . "pages/errorpage.php"; ?>" class="btn btn-solid theme-primary rounded-pill">
 										<i class="bi bi-cart-fill"></i>
 									</a>
 								</div>
@@ -168,7 +168,7 @@ $sql_eksekusi = mysqli_query($koneksi, $sql);
 			else :
 				?>
 				<div class="text-center">
-					<p class="fs-lg">Data tidak ditemukan untuk filter yang dipilih. Silakan ubah filter atau lakukan <a href="<?= base_url . "user/produks/produk.php"; ?>" onclick="window.location.assign(this.href); return false;" class="fg-primary text-decoration-none">refresh</a>.</p>
+					<p class="fs-lg">Data tidak ditemukan untuk filter yang dipilih. Silakan ubah filter atau lakukan <a href="<?= base_url . "pages/produks/produk.php"; ?>" onclick="window.location.assign(this.href); return false;" class="fg-primary text-decoration-none">refresh</a>.</p>
 				</div>
 			<?php endif; ?>
 		</div>

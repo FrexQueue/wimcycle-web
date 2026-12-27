@@ -2,16 +2,16 @@
 <div id="carouselExample" class="carousel carousel-fade carousel-overlay">
     <div class="carousel-inner">
         <div class="carousel-item active">
-            <a href="<?= base_url . "user/errorpage.php"; ?>"><img src="<?= base_url . "assets/carousel/carousel1.png"; ?>" class="d-block w-100" alt="..."></a>
+            <a href="<?= base_url . "pages/errorpage.php"; ?>"><img src="<?= base_url . "assets/carousel/carousel1.png"; ?>" class="d-block w-100" alt="..."></a>
         </div>
         <div class="carousel-item">
-            <a href="<?= base_url . "user/errorpage.php"; ?>"><img src="<?= base_url . "assets/carousel/carousel2.png"; ?>" class="d-block w-100" alt="..."></a>
+            <a href="<?= base_url . "pages/errorpage.php"; ?>"><img src="<?= base_url . "assets/carousel/carousel2.png"; ?>" class="d-block w-100" alt="..."></a>
         </div>
         <div class="carousel-item">
-            <a href="<?= base_url . "user/errorpage.php"; ?>"><img src="<?= base_url . "assets/carousel/carousel3.png"; ?>" class="d-block w-100" alt="..."></a>
+            <a href="<?= base_url . "pages/errorpage.php"; ?>"><img src="<?= base_url . "assets/carousel/carousel3.png"; ?>" class="d-block w-100" alt="..."></a>
         </div>
         <div class="carousel-item">
-            <a href="<?= base_url . "user/errorpage.php"; ?>"><img src="<?= base_url . "assets/carousel/carousel4.png"; ?>" class="d-block w-100" alt="..."></a>
+            <a href="<?= base_url . "pages/errorpage.php"; ?>"><img src="<?= base_url . "assets/carousel/carousel4.png"; ?>" class="d-block w-100" alt="..."></a>
         </div>
     </div>
     <div class="carousel-overlay-controls">

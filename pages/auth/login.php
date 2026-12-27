@@ -8,7 +8,7 @@ if (isset($_SESSION['title'])) {
     $title = "ERROR";
 }
 
-include "../../base/baseurl.php";
+include "../../baseurl.php";
 include "../../koneksi.php";
 ?>
 
@@ -26,7 +26,7 @@ include "../../koneksi.php";
     <div class="container">
         <div class="row min-vh-100 align-items-center">
             <div class="lg:col-6 d-flex justify-content-center">
-                <form action="login_handler.php" method="POST" class="d-flex flex-column gap-2 w-100" style="max-width: 28rem;">
+                <form action="<?= base_url . "logic/login_handler.php"; ?>" method="POST" class="d-flex flex-column gap-2 w-100" style="max-width: 28rem;">
 
                     <?php
                     $pesan_error = "";
@@ -49,7 +49,7 @@ include "../../koneksi.php";
             </div>
             <div class="lg:col-6 d-flex justify-content-center">
                 <div class="card align-items-center h-100">
-                    <img src="<?= base_url . "assets/error/404.png"; ?>" alt="Gambar Login" class="w-100">
+                    <img src="<?= base_url . "assets/404.png"; ?>" alt="Gambar Login" class="w-100">
                 </div>
             </div>
         </div>

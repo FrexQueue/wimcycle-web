@@ -2,7 +2,7 @@
 session_start();
 
 include "../../../koneksi.php";
-include "../../../base/baseurl.php";
+include "../../../baseurl.php";
 ?>
 
 <!DOCTYPE html>

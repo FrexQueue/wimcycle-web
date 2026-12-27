@@ -2,7 +2,7 @@
 session_start();
 $title = $_SESSION['title'] = "Wimcycle | O-Oh!";
 
-include "../base/baseurl.php";
+include "../baseurl.php";
 include "../koneksi.php";
 ?>
 
@@ -21,7 +21,7 @@ include "../koneksi.php";
 
     <!-- Awal Konten -->
     <div class="container d-flex align-items-center justify-content-around" style="margin-top: 100px; margin-bottom: 50px;">
-        <img src="<?= base_url . "assets/error/404.png"; ?>" alt="Even this image is error!" width="30%">
+        <img src="<?= base_url . "assets/404.png"; ?>" alt="Even this image is error!" width="30%">
         <div class="flex-column">
             <h1 class="fw-bold">STILL IN PROGRESS!</h1>
             <div class="d-flex fs-lg gap-2">

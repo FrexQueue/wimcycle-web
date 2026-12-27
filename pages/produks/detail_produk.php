@@ -3,7 +3,7 @@ session_start();
 $title = $_SESSION['title'] = "Detail Produk";
 
 include "../../koneksi.php";
-include "../../base/baseurl.php";
+include "../../baseurl.php";
 
 if (isset($_GET['id_sepeda'])) {
     $id_sepeda = $_GET['id_sepeda'];
@@ -55,8 +55,8 @@ $sql_eksekusi_produk = mysqli_query($koneksi, $sql_produk);
                         <h3 class="fg-success"><?= "Rp" . number_format($data['harga'], 0, ',', '.'); ?></h3>
                     </div>
                     <div class="d-flex flex-column gap-3 lg:col-3">
-                        <a href="<?= base_url . "user/errorpage.php"; ?>" class="btn btn-outline theme-success w-100">Beli Langsung</a>
-                        <a href="<?= base_url . "user/errorpage.php"; ?>" class="btn btn-solid theme-warning w-100">
+                        <a href="<?= base_url . "pages/errorpage.php"; ?>" class="btn btn-outline theme-success w-100">Beli Langsung</a>
+                        <a href="<?= base_url . "pages/errorpage.php"; ?>" class="btn btn-solid theme-warning w-100">
                             <i class="bi bi-bag-plus-fill"></i>
                             Keranjang
                         </a>
