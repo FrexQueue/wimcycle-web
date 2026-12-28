@@ -27,6 +27,7 @@ include "../../koneksi.php";
         <div class="row min-vh-100 align-items-center">
             <div class="lg:col-6 d-flex justify-content-center">
                 <form action="<?= base_url . "logic/login_handler.php"; ?>" method="POST" class="d-flex flex-column gap-2 w-100" style="max-width: 28rem;">
+                    <a class="btn btn-outline-primary w-25" href="<?= base_url . "index.php"; ?>">Kembali</a>
 
                     <?php
                     $pesan_error = "";
